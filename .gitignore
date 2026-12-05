@@ -1,0 +1,12 @@
+# Virtual environments
+.venv/
+venv/
+env/
+
+# IDE & OS files
+.idea/
+.vscode/
+__pycache__/
+*.pyc
+.DS_Store
+desktop.ini
